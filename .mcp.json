@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reachiz": {
+      "type": "http",
+      "url": "https://app.reachiz.com/mcp"
+    }
+  }
+}

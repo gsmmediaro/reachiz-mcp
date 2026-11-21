@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "reachiz-mcp",
+  "version": "1.0.0",
+  "description": "Reachiz MCP server connector and agent skills: LinkedIn + email outreach, lead lists, enrichment and Autopilot plays.",
+  "author": {
+    "name": "Reachiz",
+    "url": "https://app.reachiz.com"
+  },
+  "homepage": "https://reachiz.com/mcp",
+  "repository": "https://github.com/gsmmediaro/reachiz-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "outreach", "linkedin", "leads", "reachiz"]
+}

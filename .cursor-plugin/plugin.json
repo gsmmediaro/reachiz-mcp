@@ -1,0 +1,13 @@
+{
+  "name": "reachiz-mcp",
+  "version": "1.0.0",
+  "displayName": "Reachiz MCP",
+  "description": "Reachiz remote MCP server: lead lists, people search, enrichment, Autopilot plays and unibox tools.",
+  "author": {
+    "name": "Reachiz",
+    "url": "https://app.reachiz.com"
+  },
+  "homepage": "https://reachiz.com/mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "outreach", "linkedin", "leads"]
+}

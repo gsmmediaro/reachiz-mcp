@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.reachiz/mcp",
+  "title": "Reachiz",
+  "description": "LinkedIn + email outreach and a credit-paid people-data API: lists, finds, Autopilot, unibox.",
+  "version": "1.0.0",
+  "websiteUrl": "https://reachiz.com/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.reachiz.com/mcp"
+    }
+  ]
+}
