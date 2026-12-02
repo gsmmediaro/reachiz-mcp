@@ -1,0 +1,12 @@
+{
+  "name": "reachiz",
+  "version": "1.0.0",
+  "description": "Find leads, enrich contacts and run LinkedIn and email outreach.",
+  "author": {
+    "name": "Reachiz",
+    "email": "support@reachiz.com"
+  },
+  "homepage": "https://reachiz.com",
+  "repository": "https://github.com/gsmmediaro/reachiz-mcp",
+  "license": "MIT"
+}
