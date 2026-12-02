@@ -43,7 +43,7 @@ Key scopes mirror the REST API (`lists.read`, `leads.write`, `billing.read`, ...
 - **ChatGPT** — Settings → Connectors → Advanced → Developer mode → create a connector with the URL above and OAuth.
 - **Cursor** — `.cursor/mcp.json` with the config block above, or open a `cursor://` install deeplink.
 - **Codex / raw config** — same JSON block in the client's MCP config.
-- **Claude Code plugin** — this repo is a plugin (`.claude-plugin/plugin.json`): it adds the server and the `reachiz-outreach` skill, which walks the Autopilot and manual flows.
+- **Claude Code plugin** — this repo is a plugin (`.claude-plugin/plugin.json`): it adds the server and the `reachiz-outreach` skill, which walks the Autopilot and manual flows. Try it locally with `git clone https://github.com/gsmmediaro/reachiz-mcp && claude --plugin-dir ./reachiz-mcp`.
 
 ## What it does
 

@@ -46,4 +46,4 @@ It needs a trial or a paid plan; when get_started says so, offer the plan (billi
 - Billing: credits, packs, plan, add-ons, auto top-up, invoices, cancel. A plan change charges the card now.
 
 Read references/approvals.md before any tool that sends, spends credits, connects an outside service or deletes data.
-Read references/credits.md when the user asks what something costs or when credits run low.
+Read references/credits.md when the user asks what something costs, when credits run low, or before changing the plan.
