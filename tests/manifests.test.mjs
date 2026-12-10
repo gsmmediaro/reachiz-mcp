@@ -98,3 +98,20 @@ test("no tracked text file carries a live API key", () => {
     for (const pattern of patterns) assert.doesNotMatch(text, pattern, file);
   }
 });
+
+test("a skill that shows confirm: true also tells the agent to get approval", () => {
+  for (const dir of skillDirs) {
+    const text = read(`skills/${dir}/SKILL.md`);
+    if (!/confirm:\s*true/.test(text)) continue;
+    assert.match(text, /approv|ask the user|their (OK|approval)/i, `skills/${dir}/SKILL.md: confirm: true without an approval rule`);
+  }
+});
+
+test("a skill that names a non-default tool also documents the call_tool wrapper", () => {
+  const nonDefault = /\b(get_searches_by_id|get_conversations|post_conversations|get_autopilot_plays_by_id|post_autopilot|patch_autopilot|get_autopilot_alerts)\b/;
+  for (const dir of skillDirs) {
+    const text = read(`skills/${dir}/SKILL.md`);
+    if (!nonDefault.test(text)) continue;
+    assert.match(text, /call_tool/, `skills/${dir}/SKILL.md: names a non-default tool without the call_tool wrapper`);
+  }
+});
