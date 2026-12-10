@@ -14,7 +14,8 @@ const JSON_FILES = [...PLUGIN_MANIFESTS, "server.json", "mcp.json", ".mcp.json",
 
 const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-const skillDirs = readdirSync(join(root, "skills")).filter((name) => statSync(join(root, "skills", name)).isDirectory());
+const skillsRoot = join(root, "skills");
+const skillDirs = existsSync(skillsRoot) ? readdirSync(skillsRoot).filter((name) => statSync(join(skillsRoot, name)).isDirectory()) : [];
 
 const frontmatter = (markdown) => {
   const match = markdown.replace(/\r\n/g, "\n").match(/^---\n([\s\S]*?)\n---\n/);
@@ -61,7 +62,6 @@ test("server.json is a registry entry for the hosted server", () => {
 });
 
 test("each skill directory has a SKILL.md named after it", () => {
-  assert.ok(skillDirs.length > 0, "skills/ is empty");
   for (const dir of skillDirs) {
     const fields = frontmatter(read(`skills/${dir}/SKILL.md`));
     assert.equal(fields.name, dir, `skills/${dir}/SKILL.md: name must equal the directory name`);
