@@ -5,7 +5,7 @@ description: Use when the user asks to build a lead list on Reachiz — "find me
 
 # Build a lead list with Reachiz
 
-Endpoint context: every tool below runs on the connected `reachiz` MCP server. Tools not in the default list (22 tools) must be called as `call_tool { name: "<tool>", arguments: {...} }` — calling them directly returns "Invalid params".
+Tools not in the default list (22 tools) must be called as `call_tool { name: "<tool>", arguments: {...} }` — calling them directly returns "Invalid params".
 
 ## Steps
 

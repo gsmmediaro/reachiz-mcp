@@ -88,4 +88,4 @@ Tool failures come back as `isError: true` with a text message ending in a stabl
 
 ## Legal
 
-Endpoint: https://app.reachiz.com/mcp · Product: https://reachiz.com/mcp · Privacy: https://app.reachiz.com/privacy-policy · Terms: https://app.reachiz.com/terms-of-service · Contact: https://app.reachiz.com/contact
+Product: https://reachiz.com/mcp · Privacy: https://app.reachiz.com/privacy-policy · Terms: https://app.reachiz.com/terms-of-service · Contact: https://app.reachiz.com/contact
